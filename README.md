@@ -78,6 +78,8 @@ Numerical Stability: Adds checks for small or zero mean_diag in feature computat
 
   ## Training data for Hyderabad
   https://huggingface.co/datasets/AshmithaIRRI/Hyderabad_training_data (please find this link)
+  ## Training data for Varnasi
+  https://huggingface.co/datasets/AshmithaIRRI/training_varnasi
 
   
 
