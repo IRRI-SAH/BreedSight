@@ -76,3 +76,8 @@ Numerical Stability: Adds checks for small or zero mean_diag in feature computat
 - Please refer key_note_to_users file for package installation
 - Use MainTuning.py for BreedSightTuning model
 
+  ## Training data for Hyderabad
+  https://huggingface.co/datasets/AshmithaIRRI/Hyderabad_training_data (please find this link)
+
+  
+
