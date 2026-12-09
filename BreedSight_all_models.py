@@ -47,7 +47,7 @@ IMPROVED_PARAMS = {
     'dropout_rate': 0.3,     # More reasonable dropout
     'rf_n_estimators': 500,  # Increased for stability
     'rf_max_depth': None,    # Let trees grow fully
-    'alpha': 0.5,            # More balanced ensemble weighting
+    'alpha': 0.4,            # More balanced ensemble weighting
     'fixed_epochs_final': 150,  # Fixed epochs for final training (no early stopping)
 }
 
@@ -59,7 +59,7 @@ TRULY_FIXED_PARAMETERS={
     'dropout_rate':0.3,
     'rf_n_estimators':200,
     'rf_max_depth':15,
-    'alpha':0.5,
+    'alpha':0.4,
     'fixed_epochs_final':1000,
     #cv specific parameters
     'outer_n_splits':5,
